@@ -1,27 +1,3 @@
 ﻿{
-"$schema": "https://openapi.vercel.sh/vercel.json",
-"services": {
-"web": {
-  "root": "web",
-  "framework": "vite"
-},
-"app": {
-  "root": "app",
-  "framework": "vite"
-}
-},
-"rewrites": [
-{
-  "source": "/dashboard/(.*)",
-  "destination": {
-    "service": "app"
-  }
-},
-{
-  "source": "/(.*)",
-  "destination": {
-    "service": "web"
-  }
-}
-]
+  "$schema": "https://openapi.vercel.sh/vercel.json"
 }
