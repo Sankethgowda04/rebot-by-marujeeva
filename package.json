@@ -1,0 +1,13 @@
+{
+  "name": "rebot-platform",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "dev:api": "node api/server.mjs",
+    "install:all": "npm --prefix web install && npm --prefix app install",
+    "dev:web": "npm --prefix web run dev",
+    "dev:app": "npm --prefix app run dev -- --port 5174",
+    "build:web": "npm --prefix web run build",
+    "build:app": "npm --prefix app run build"
+  }
+}

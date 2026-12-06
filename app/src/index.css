@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ios-bg-primary: #F2F2F7;
+    --ios-bg-elevated: rgba(255, 255, 255, 0.84);
+    --ios-bg-secondary: #E5E5EA;
+    --ios-label-primary: #1C1C1E;
+    --ios-label-secondary: #6E6E73;
+    --ios-separator: rgba(60, 60, 67, 0.12);
+    --ios-green: #34C759;
+    --ios-blue: #007AFF;
+    --ios-teal: #30B0C7;
+    --ios-indigo: #5856D6;
+
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  .dark {
+    --ios-bg-primary: #000000;
+    --ios-bg-elevated: rgba(28, 28, 30, 0.78);
+    --ios-bg-secondary: #2C2C2E;
+    --ios-label-primary: #F5F5F7;
+    --ios-label-secondary: #98989D;
+    --ios-separator: rgba(84, 84, 88, 0.34);
+    --ios-green: #30D158;
+    --ios-blue: #0A84FF;
+    --ios-teal: #64D2FF;
+    --ios-indigo: #5E5CE6;
+  }
+
+  body {
+    background-color: var(--ios-bg-primary);
+    color: var(--ios-label-primary);
+    letter-spacing: -0.012em;
+    line-height: 1.45;
+  }
+
+  h1, .ios-large-title {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", sans-serif;
+    letter-spacing: -0.028em;
+    font-weight: 700;
+  }
+
+  h2, h3, .ios-title {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", sans-serif;
+    letter-spacing: -0.02em;
+    font-weight: 600;
+  }
+
+  code, pre, .font-mono {
+    font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html:not(.dark) {
+  color-scheme: light;
+}
+
+/* Apple Liquid Glass & iOS Grouped Surface Materials */
+.apple-glass {
+  background: rgba(255, 255, 255, 0.76);
+  backdrop-filter: saturate(190%) blur(26px);
+  -webkit-backdrop-filter: saturate(190%) blur(26px);
+}
+
+.dark .apple-glass {
+  background: rgba(28, 28, 30, 0.74);
+  backdrop-filter: saturate(190%) blur(28px);
+  -webkit-backdrop-filter: saturate(190%) blur(28px);
+}
+
+.ios-surface {
+  background: var(--ios-bg-elevated);
+  backdrop-filter: saturate(160%) blur(20px);
+  -webkit-backdrop-filter: saturate(160%) blur(20px);
+  border: 1px solid var(--ios-separator);
+  border-radius: 26px;
+  box-shadow: 0 8px 28px -12px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.dark .ios-surface {
+  box-shadow: 0 20px 44px -18px rgba(0, 0, 0, 0.72), inset 0 1px 0 0 rgba(255, 255, 255, 0.09);
+}
+
+.ios-pill-btn {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.ios-pill-btn:active {
+  transform: scale(0.965);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

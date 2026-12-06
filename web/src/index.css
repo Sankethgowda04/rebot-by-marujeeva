@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3 {
+    letter-spacing: -0.03em;
+  }
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: saturate(180%) blur(24px);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel-strong {
+  background: rgba(12, 12, 14, 0.78);
+  backdrop-filter: saturate(190%) blur(28px);
+  -webkit-backdrop-filter: saturate(190%) blur(28px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.light-mode .glass-panel {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(5, 5, 5, 0.08);
+  box-shadow: 0 20px 50px -24px rgba(0, 0, 0, 0.12);
+}
+
+.light-mode .glass-panel-strong {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(5, 5, 5, 0.1);
+}
+
+.hero-radial {
+  background:
+    radial-gradient(60% 50% at 50% 0%, rgba(34, 197, 94, 0.22) 0%, rgba(14, 165, 233, 0.12) 45%, rgba(5, 5, 5, 0) 100%);
+}
+
+.grid-hairline {
+  background-size: 64px 64px;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+}

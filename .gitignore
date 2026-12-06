@@ -1,0 +1,8 @@
+﻿node_modules/
+app/node_modules/
+web/node_modules/
+dist/
+app/dist/
+web/dist/
+app/.env
+api/rebot-api-store.json
